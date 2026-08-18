@@ -1,0 +1,82 @@
+:root {
+  /* Core Cinematic Color Tokens */
+  --ink: #0e1210;
+  --ink-2: #161d19;
+  --ink-3: #1f2a24;
+  --paper: #fdf1e1;
+  --paper-2: #f4e5ce;
+  --paper-trans: rgba(253, 241, 225, 0.88);
+  --paper-muted: rgba(253, 241, 225, 0.65);
+  --paper-faint: rgba(253, 241, 225, 0.12);
+  --sky: #79b7dd;
+  --sky-deep: #3a6e8e;
+  --accent: #e9a05a;
+  --accent-2: #d77650;
+  --accent-glow: rgba(233, 160, 90, 0.35);
+  --rule: rgba(253, 241, 225, 0.22);
+  --rule-bright: rgba(253, 241, 225, 0.42);
+  --shadow-dark: rgba(0, 0, 0, 0.35);
+  --shadow-glow: rgba(233, 160, 90, 0.18);
+
+  /* Typography */
+  --font-display: 'Fraunces Variable', 'Fraunces', 'Ogg Medium', Georgia, serif;
+  --font-heading: 'Syne', sans-serif;
+  --font-body: 'Inter Tight Variable', 'Inter Tight', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Parallax Dynamic Rig Defaults */
+  --mx: 0;
+  --my: 0;
+  --portfolio-progress: 0;
+  --back-opacity: 1;
+  --back-x: 0px;
+  --back-y: 0px;
+  --back-scale: 0.76;
+  --four-y: 10vh;
+  --four-scale: 0.78;
+  --bazaar-y: 20vh;
+  --blur-px: 0px;
+  --back-brightness: 1;
+  --bazaar-blur-px: 0px;
+  --bazaar-brightness: 1;
+  --bazaar-saturation: 1;
+  --shade-opacity: 1;
+  --shade-z: 2;
+  --shade-top-alpha: 0;
+  --shade-mid-alpha: 0;
+  --shade-bottom-alpha: 0;
+  --blur-tint: 74, 181, 224;
+  --title-y: 0px;
+  --title-scale: 1;
+  --title-opacity: 1;
+  --bridge-x: -50%;
+  --bridge-y: 0px;
+  --bridge-bottom: 5vh;
+  --bridge-width: 67.2vw;
+  --bridge-scale: 1.02;
+  --split-left-x: -50%;
+  --split-left-y: 0px;
+  --split-left-scale: 1;
+  --split-right-x: -50%;
+  --split-right-y: 0px;
+  --split-right-scale: 1;
+  --frame2-opacity: 0;
+  --frame2-x: -50%;
+  --frame2-y: -50%;
+  --frame2-scale: 1.06;
+  --intro-copy-y: 0px;
+  --intro-copy-opacity: 1;
+  --panel2-opacity: 0;
+  --panel2-y: calc(-50% + 58px);
+  --panel3-opacity: 0;
+  --panel3-y: calc(-50% + 58px);
+  --sights-opacity: 0;
+  --sights-controls-opacity: 0;
+  --sights-y: 0px;
+  --sights-enter-x: 420vw;
+  --sights-visibility: hidden;
+  --sights-shift: 0px;
+  --sights-scale: 1;
+  --sights-top: clamp(112px, 19vh, 220px);
+  --sights-screen-top: clamp(112px, 19vh, 220px);
+}
