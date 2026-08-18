@@ -8,7 +8,7 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ onScrollToTop }) => {
   const [copied, setCopied] = useState(false);
-  const email = 'shashanthpittala@gmail.com';
+  const email = 'shashanthnetha2@gmail.com';
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(email);
@@ -20,6 +20,11 @@ export const Footer: React.FC<FooterProps> = ({ onScrollToTop }) => {
       colors: ['#e9a05a', '#fdf1e1', '#79b7dd'],
     });
     setTimeout(() => setCopied(false), 2400);
+  };
+
+  const handleOpenMail = () => {
+    const mailtoUrl = `mailto:${email}?subject=${encodeURIComponent("Let's build something remarkable — Shashanth Netha")}`;
+    window.location.href = mailtoUrl;
   };
 
   return (
@@ -64,7 +69,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollToTop }) => {
             Open to high-impact engineering opportunities, innovative AI ventures, and research collaborations.
           </p>
 
-          {/* Copy Email Button */}
+          {/* Action Buttons */}
           <div style={{ display: 'inline-flex', flexWrap: 'wrap', justifyContent: 'center', gap: '16px' }}>
             <button
               onClick={handleCopyEmail}
@@ -80,6 +85,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollToTop }) => {
                 fontWeight: 700,
                 boxShadow: '0 16px 40px rgba(0, 0, 0, 0.3)',
                 cursor: 'pointer',
+                border: 'none',
                 transition: 'transform 0.2s ease',
               }}
             >
@@ -88,7 +94,10 @@ export const Footer: React.FC<FooterProps> = ({ onScrollToTop }) => {
             </button>
 
             <a
-              href={`mailto:${email}`}
+              href={`mailto:${email}?subject=${encodeURIComponent("Let's build something remarkable — Shashanth Netha")}`}
+              onClick={handleOpenMail}
+              target="_blank"
+              rel="noreferrer"
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -101,6 +110,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollToTop }) => {
                 fontSize: '15px',
                 fontWeight: 600,
                 textDecoration: 'none',
+                cursor: 'pointer',
                 transition: 'transform 0.2s ease',
               }}
             >
@@ -182,3 +192,5 @@ export const Footer: React.FC<FooterProps> = ({ onScrollToTop }) => {
     </footer>
   );
 };
+
+export default Footer;
